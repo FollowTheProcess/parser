@@ -1,3 +1,3 @@
 module go.followtheprocess.codes/parser
 
-go 1.26
+go 1.27
